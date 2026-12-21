@@ -2835,14 +2835,14 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1117/1.1427048
-  title: Cross talk in the Lambert-Beer calculation for near-infrared wavelengths
-    estimated by Monte Carlo simulations
+  title: Crosstalk in the Lambert-Beer calculation for near-infrared wavelengths estimated
+    by Monte simulations
   authors:
-  - K. Uludag
-  - M. Kohl
-  - J. Steinbrink
-  - H. Obrig
-  - A. Villringer
+  - Kamil Uludag
+  - Matthias Kohl-Bareis
+  - Jens Steinbrink
+  - Hellmuth Obrig
+  - Arno Villringer
   publisher: Journal of Biomedical Optics
   date: '2002-01-01'
   link: https://doi.org/bdh8bj
@@ -2888,10 +2888,15 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1117/1.1482719
-  title: 'Noninvasive monitoring of cerebral blood flow by a dye bolus method: Separation
+  title: 'Noninvasive monitoring of cerebral blood flow by a dye bolus method:  separation
     of brain from skin and skull signals'
   authors:
+  - Matthias Kohl-Bareis
   - Hellmuth Obrig
+  - Jens Steinbrink
+  - Jasmin Malak
+  - Kamil Uludag
+  - Arno Villringer
   publisher: Journal of Biomedical Optics
   date: '2002-07-01'
   link: https://doi.org/dx27gj
